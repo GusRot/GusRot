@@ -1,44 +1,35 @@
-###  Version of README [English](./README-en.md)  
+<img align="right" alt="Gustavo Rotta" width="110" src="https://github.com/GusRot.png">
+
 ### Olá, sou Gustavo Rotta 👋
 
-- 🔭 Adobe Certified Expert Front-End Developer - Adobe Commerce
-- 💻 Magento2 / React / React Native
-- +20 Serviços Gerenciados(manutenção)
-- +15 Frontend Theming
-  - 3 multistores
-  - 3 B2B
-  - 1 multistore com 6 websites
-- Setores de Experiência:
-  - 🥗 Produtos Naturais
-  - 🧰 Peças hidraulicas
-  - ⚙  Peças Mecanicas
-  - 🍞 Agricultura e Alimentação
-  - 🏅 Esportes
-  - 🔫 Armas brancas e letais
+Desenvolvedor Adobe Commerce (Magento 2), focado em front-end, temas e módulos sob medida.
+
+- 🛒 **37 lojas** Adobe Commerce / Magento entregues ou mantidas: **15 B2B** e **12 multi-website** (até 9 sites numa instalação)
+- 🧩 **15 módulos próprios** (Page Builder, performance, UI, estoque, debugging)
+- ♿ Acessibilidade, Hyvä e Adobe App Builder
+- 🏭 Setores: tático e defesa · alimentos e orgânicos · industrial · saúde e mobilidade · fitness · automotivo
+
+#### 🏅 Certificações
+
+[![Adobe Certified Expert – Adobe Commerce Front-End Developer](https://img.shields.io/badge/Adobe_Certified_Expert-Commerce_Front--End_Developer-EB1000?style=for-the-badge&logo=adobe&logoColor=white)](https://certification.adobe.com/credential/verify/9541bca3-b1f2-431a-8c9b-3bd92fa1984f)
+
+[![Adobe Certified Professional – Adobe Commerce Developer](https://img.shields.io/badge/Adobe_Certified_Professional-Commerce_Developer-EB1000?style=for-the-badge&logo=adobe&logoColor=white)](https://certification.adobe.com/credential/verify/b201e6a2-673a-4bcb-b6dc-7f803c30f55f)
+
+#### 🛠️ Stack
+
+<p>
+  <img alt="Magento" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/magento/magento-original.svg">
+  <img alt="PHP" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
+  <img alt="JavaScript" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+  <img alt="TypeScript" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+  <img alt="React / React Native" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+  <img alt="Next.js" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg">
+  <img alt="Node.js" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+  <img alt="LESS" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/less/less-plain-wordmark.svg">
+  <img alt="Tailwind CSS" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg">
+  <img alt="Git" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+</p>
 
 [![wakatime](https://wakatime.com/badge/user/04f1420e-9d57-410a-bdc7-d768fb237a52.svg)](https://wakatime.com/@04f1420e-9d57-410a-bdc7-d768fb237a52)
 
-<div align="start">
-  <a href="https://github.com/GusRot">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GusRot&layout=compact&langs_count=7&theme=dracula"/>
-</div>
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="GusRot-Magento" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/magento/magento-original.svg">
-  <img align="center" alt="GusRot-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="GusRot-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="GusRot-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="GusRot-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="GusRot-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="GusRot-NodeJs" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="GusRot-git" height="30" width="40" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/git.svg">
-  <img align="center" alt="GusRot-SASS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg">
-  <img align="center" alt="GusRot-JQuery" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg">
-
-  <img align="center" alt="GusRot-Jira" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original-wordmark.svg">
-  <img align="center" alt="GusRot-Yarn" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original-wordmark.svg">
-  <img align="center" alt="GusRot-Linux" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-plain.svg">
-  <img align="center" alt="GusRot-VsCode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg">
-  <img align="right" alt="GusRot-pic" height="70" src="https://bn02pap001files.storage.live.com/y4mnBgzDZRywXOSkCOrla-BZz26eT3-sd0I5GpryxVXfFvcKD8vbjQrTi5n7NvS-JPCYWfVP4GaGbQpXMt6yQJZL9JBBYktMEo1kWZ2_AhOW0ZLfTs9HxcE7_bfvtdd0cz3mJHknrco89zrTU3JumutOagsxBgt4Lv7dPO6lov-dDIZSLVM0ktzjJYqwNa28b9J?width=506&height=547&cropmode=none">
-</div>
-
+<sub>🇺🇸 [English version](./README-en.md)</sub>
