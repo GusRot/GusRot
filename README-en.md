@@ -4,9 +4,11 @@
 
 Adobe Commerce (Magento 2) developer focused on front-end, theming and custom modules.
 
+- 🎓 MSc in Software Engineering (UFRN), with [research on e-commerce accessibility](https://repositorio.ufrn.br/handle/123456789/71138)
+- ♿ Co-author of **A11y Audit**, an accessibility audit platform for e-commerce, registered with INPI, the Brazilian IP office (BR512026009568-9)
 - 🛒 **37 Adobe Commerce / Magento stores** built or maintained: **15 B2B** and **12 multi-website** (up to 9 sites on one install)
 - 🧩 **15 custom modules** (Page Builder, performance, UI, inventory, debugging)
-- ♿ Accessibility, Hyvä and Adobe App Builder
+- ⚡ Hyvä and Adobe App Builder
 - 🏭 Industries: tactical & defense · food & organic · industrial · health & mobility · fitness · automotive
 
 #### 🏅 Certifications
