@@ -5,7 +5,7 @@
 Desenvolvedor Adobe Commerce (Magento 2), focado em front-end, temas e módulos sob medida.
 
 - 🎓 Mestre em Engenharia de Software (UFRN), com [pesquisa em acessibilidade no e-commerce](https://repositorio.ufrn.br/handle/123456789/71138)
-- ♿ Coautor do **A11y Audit**, plataforma de auditoria de acessibilidade para e-commerce com registro no INPI (BR512026009568-9)
+- ♿ Coautor do [**A11y Audit**](https://github.com/GusRot/a11y-audit), plataforma de auditoria de acessibilidade para e-commerce com registro no INPI (BR512026009568-9)
 - 🛒 **37 lojas** Adobe Commerce / Magento entregues ou mantidas: **15 B2B** e **12 multi-website** (até 9 sites numa instalação)
 - 🧩 **15 módulos próprios** (Page Builder, performance, UI, estoque, debugging)
 - ⚡ Hyvä e Adobe App Builder
