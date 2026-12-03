@@ -10,7 +10,7 @@ Adobe Commerce (Magento 2) developer focused on front-end, theming and custom mo
 #### 🛍️ Adobe Commerce
 
 - 🛒 **+30 Adobe Commerce / Magento stores** built or maintained: **+10 B2B** and **+10 multi-website** (up to 9 sites on one install)
-- 🧩 **15 custom modules** (Page Builder, performance, UI, inventory, debugging)
+- 🧩 **Custom modules** (Page Builder, performance, UI, inventory, debugging)
 - ⚡ Hyvä and Adobe App Builder
 - 🏭 Industries: tactical & defense · food & organic · industrial · health & mobility · fitness · automotive
 
