@@ -1,4 +1,4 @@
-<img align="right" alt="Gustavo Rotta" width="110" src="https://github.com/GusRot.png">
+<p align="right"><a href="https://www.linkedin.com/in/gustavo-rotta-6447b0163">LinkedIn</a> · <a href="./README-en.md">🇺🇸 English version</a></p>
 
 ### Olá, sou Gustavo Rotta 👋
 
@@ -42,5 +42,3 @@ Desenvolvedor Adobe Commerce (Magento 2), focado em front-end, temas e módulos 
 </p>
 
 [![wakatime](https://wakatime.com/badge/user/04f1420e-9d57-410a-bdc7-d768fb237a52.svg)](https://wakatime.com/@04f1420e-9d57-410a-bdc7-d768fb237a52)
-
-<sub>🇺🇸 [English version](./README-en.md)</sub>
