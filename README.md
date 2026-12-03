@@ -2,14 +2,23 @@
 
 ### Olá, sou Gustavo Rotta 👋
 
-Desenvolvedor Adobe Commerce (Magento 2), focado em front-end, temas e módulos sob medida.
+Desenvolvedor Adobe Commerce (Magento 2), focado em front-end, temas e módulos sob medida, e em apps mobile com React Native.
 
 - 🎓 Mestre em Engenharia de Software (UFRN), com [pesquisa em acessibilidade no e-commerce](https://repositorio.ufrn.br/handle/123456789/71138)
 - ♿ Coautor do [**A11y Audit**](https://github.com/GusRot/a11y-audit), plataforma de auditoria de acessibilidade para e-commerce com registro no INPI (BR512026009568-9)
-- 🛒 **37 lojas** Adobe Commerce / Magento entregues ou mantidas: **15 B2B** e **12 multi-website** (até 9 sites numa instalação)
+
+#### 🛍️ Adobe Commerce
+
+- 🛒 **+30 lojas** Adobe Commerce / Magento entregues ou mantidas: **+10 B2B** e **+10 multi-website** (até 9 sites numa instalação)
 - 🧩 **15 módulos próprios** (Page Builder, performance, UI, estoque, debugging)
 - ⚡ Hyvä e Adobe App Builder
 - 🏭 Setores: tático e defesa · alimentos e orgânicos · industrial · saúde e mobilidade · fitness · automotivo
+
+#### 📱 React Native
+
+[**Fiski**](https://www.fiski.com.br) (em breve): app de gestão para micro e pequenos negócios de serviços, com agenda por profissional, atendimentos e pagamentos (Pix, sinal e multa), clientes e catálogo, página de agendamento online, controle de faturamento e limite do MEI, e emissão de NFS-e pela API nacional. Feito com Expo + React Native.
+
+- 🔗 Integrações de apps mobile com e-commerce
 
 #### 🏅 Certificações
 

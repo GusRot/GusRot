@@ -2,14 +2,23 @@
 
 ### Hi, I'm Gustavo Rotta 👋
 
-Adobe Commerce (Magento 2) developer focused on front-end, theming and custom modules.
+Adobe Commerce (Magento 2) developer focused on front-end, theming and custom modules, also building mobile apps with React Native.
 
 - 🎓 MSc in Software Engineering (UFRN), with [research on e-commerce accessibility](https://repositorio.ufrn.br/handle/123456789/71138)
 - ♿ Co-author of [**A11y Audit**](https://github.com/GusRot/a11y-audit), an accessibility audit platform for e-commerce, registered with INPI, the Brazilian IP office (BR512026009568-9)
-- 🛒 **37 Adobe Commerce / Magento stores** built or maintained: **15 B2B** and **12 multi-website** (up to 9 sites on one install)
+
+#### 🛍️ Adobe Commerce
+
+- 🛒 **+30 Adobe Commerce / Magento stores** built or maintained: **+10 B2B** and **+10 multi-website** (up to 9 sites on one install)
 - 🧩 **15 custom modules** (Page Builder, performance, UI, inventory, debugging)
 - ⚡ Hyvä and Adobe App Builder
 - 🏭 Industries: tactical & defense · food & organic · industrial · health & mobility · fitness · automotive
+
+#### 📱 React Native
+
+[**Fiski**](https://www.fiski.com.br) (coming soon): an operations app for Brazilian micro and small service businesses, covering per-staff scheduling, appointments and payments (Pix, deposits and fees), customers and service catalog, an online booking page, revenue and MEI limit tracking, and NFS-e (service invoice) issuing through the national API. Built with Expo + React Native.
+
+- 🔗 Mobile app and e-commerce integrations
 
 #### 🏅 Certifications
 
